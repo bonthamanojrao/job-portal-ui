@@ -55,3 +55,4 @@ Flat config (`eslint.config.js`). The `no-unused-vars` rule ignores variables st
 - Raise a PR.
 - Once PR is merged delete the remote feature branch and local branch 
 - Close the issue with proper comments which includes the changes done if feature branch was created to resolve the issue
+- Delete the branch if remote and local if it was created as a apart of worktree , once PR is merged.
