@@ -150,7 +150,7 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex flex-wrap justify-center md:justify-start gap-6 text-sm text-gray-400 mb-6 md:mb-0">
               <a
-                title="Read how we handle and protect your data"
+                title="Your data is safe with us. Click to review the policy document."
                 className="group relative hover:text-white transition-colors duration-300"
               >
                 <span className="relative z-10">Privacy Policy</span>
