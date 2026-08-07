@@ -43,3 +43,15 @@ Three roles with route protection via `ProtectedRoute` component:
 ### ESLint
 
 Flat config (`eslint.config.js`). The `no-unused-vars` rule ignores variables starting with uppercase or underscore (`varsIgnorePattern: '^[A-Z_]'`).
+
+### git changes
+
+- Check for any open issues when requested 
+- Create a feature branch with appropriate name prefixed with feature
+- Create a plan before modifying any code files and ask for confirmation
+- If confirmed perform all the code changes
+- Do not run any code checks automatically.
+- If prompted commit and push the changes in local and remote branch 
+- Raise a PR.
+- Once PR is merged delete the remote feature branch and local branch 
+- Close the issue with proper comments if feature branch wasas created to resolve the issue
