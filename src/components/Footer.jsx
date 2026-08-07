@@ -28,6 +28,7 @@ const Footer = () => {
                 href="https://twitter.com/jobportal"
                 target="_blank"
                 rel="noopener noreferrer"
+                title="Follow us on Twitter"
                 className="group p-3 bg-gray-800/50 hover:bg-gradient-to-r hover:from-blue-600 hover:to-blue-700 rounded-xl transition-all duration-300 transform hover:scale-110 hover:-translate-y-1"
               >
                 <svg
@@ -42,6 +43,7 @@ const Footer = () => {
                 href="https://linkedin.com/company/jobportal"
                 target="_blank"
                 rel="noopener noreferrer"
+                title="Connect with us on LinkedIn"
                 className="group p-3 bg-gray-800/50 hover:bg-gradient-to-r hover:from-blue-700 hover:to-blue-800 rounded-xl transition-all duration-300 transform hover:scale-110 hover:-translate-y-1"
               >
                 <svg
@@ -56,6 +58,7 @@ const Footer = () => {
                 href="https://github.com/jobportal"
                 target="_blank"
                 rel="noopener noreferrer"
+                title="View our GitHub"
                 className="group p-3 bg-gray-800/50 hover:bg-gradient-to-r hover:from-gray-600 hover:to-gray-700 rounded-xl transition-all duration-300 transform hover:scale-110 hover:-translate-y-1"
               >
                 <svg
@@ -70,6 +73,7 @@ const Footer = () => {
                 href="https://instagram.com/jobportal"
                 target="_blank"
                 rel="noopener noreferrer"
+                title="Follow us on Instagram"
                 className="group p-3 bg-gray-800/50 hover:bg-gradient-to-r hover:from-purple-600 hover:to-pink-600 rounded-xl transition-all duration-300 transform hover:scale-110 hover:-translate-y-1"
               >
                 <svg
@@ -91,6 +95,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/jobs"
+                  title="Explore all available job listings"
                   className="group flex items-center text-gray-300 hover:text-white transition-all duration-300"
                 >
                   <span className="w-2 h-2 bg-primary-400 rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
@@ -100,6 +105,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/companies"
+                  title="Discover companies hiring on JobPortal"
                   className="group flex items-center text-gray-300 hover:text-white transition-all duration-300"
                 >
                   <span className="w-2 h-2 bg-primary-400 rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
@@ -117,6 +123,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/login"
+                  title="Sign in as an employer to post a job"
                   className="group flex items-center text-gray-300 hover:text-white transition-all duration-300"
                 >
                   <span className="w-2 h-2 bg-purple-400 rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
@@ -126,6 +133,7 @@ const Footer = () => {
               <li>
                 <Link
                   to="/login"
+                  title="Sign in as an employer to browse candidates"
                   className="group flex items-center text-gray-300 hover:text-white transition-all duration-300"
                 >
                   <span className="w-2 h-2 bg-purple-400 rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
@@ -141,20 +149,30 @@ const Footer = () => {
 
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex flex-wrap justify-center md:justify-start gap-6 text-sm text-gray-400 mb-6 md:mb-0">
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <a
+                title="Read how we handle and protect your data"
+                className="group relative hover:text-white transition-colors duration-300"
+              >
                 <span className="relative z-10">Privacy Policy</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <a
+                title="Review the terms and conditions for using JobPortal"
+                className="group relative hover:text-white transition-colors duration-300"
+              >
                 <span className="relative z-10">Terms of Service</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <a
+                title="Learn about our use of cookies"
+                className="group relative hover:text-white transition-colors duration-300"
+              >
                 <span className="relative z-10">Cookie Policy</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
               <Link
                 to="/contact"
+                title="Get in touch with our team"
                 className="group relative hover:text-white transition-colors duration-300"
               >
                 <span className="relative z-10">Contact Us</span>
